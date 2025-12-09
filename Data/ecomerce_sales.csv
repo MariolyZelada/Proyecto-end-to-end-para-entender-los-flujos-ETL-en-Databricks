@@ -1,0 +1,111 @@
+order_id,order_date,customer_id,product_id,product_name,category,quantity,unit_price,discount,payment_method,channel,status
+1,2025-01-01,101,501,"Auriculares Pro","Electrónica",1,59.99,0,credit_card,organic,completed
+2,2025-01-01,102,601,"Zapatillas RunX","Deportes",1,89.90,10,debit_card,ads,completed
+3,2025-01-01,103,701,"Silla Gamer Ultra","Hogar",1,199.00,0,credit_card,email,completed
+4,2025-01-01,101,801,"Remera Oversize","Moda",2,15.50,0,credit_card,organic,completed
+5,2025-01-02,104,502,"Auriculares Lite","Electrónica",1,29.99,0,credit_card,organic,completed
+6,2025-01-02,105,702,"Escritorio Compact","Hogar",1,129.00,5,debit_card,ads,completed
+7,2025-01-02,106,901,"Mouse RGB","Electrónica",1,25.00,0,credit_card,organic,completed
+8,2025-01-02,107,902,"Teclado Mecánico","Electrónica",1,75.00,0,credit_card,organic,completed
+9,2025-01-02,108,602,"Zapatillas AirFlow","Deportes",1,110.00,15,debit_card,ads,completed
+10,2025-01-03,109,802,"Pantalón Cargo","Moda",1,35.00,0,credit_card,email,completed
+11,2025-01-03,110,702,"Escritorio Compact","Hogar",1,129.00,0,credit_card,organic,completed
+12,2025-01-03,111,503,"Auriculares Pro Max","Electrónica",1,89.99,20,credit_card,ads,completed
+13,2025-01-03,112,903,"Mouse Wireless","Electrónica",1,19.99,0,debit_card,organic,completed
+14,2025-01-03,113,901,"Mouse RGB","Electrónica",1,25.00,0,credit_card,organic,completed
+15,2025-01-04,114,803,"Remera Training","Moda",1,22.00,0,credit_card,email,completed
+16,2025-01-04,115,701,"Silla Gamer Ultra","Hogar",1,199.00,0,debit_card,organic,completed
+17,2025-01-04,116,603,"Zapatillas Street","Deportes",1,95.00,5,debit_card,ads,completed
+18,2025-01-04,117,801,"Remera Oversize","Moda",1,15.50,0,credit_card,organic,completed
+19,2025-01-04,118,503,"Auriculares Pro Max","Electrónica",1,89.99,0,credit_card,ads,completed
+20,2025-01-05,119,903,"Mouse Wireless","Electrónica",2,19.99,0,credit_card,organic,completed
+21,2025-01-05,102,702,"Escritorio Compact","Hogar",1,129.00,10,debit_card,ads,completed
+22,2025-01-05,120,804,"Buzo Hoodie","Moda",1,45.00,0,credit_card,email,completed
+23,2025-01-05,121,701,"Silla Gamer Ultra","Hogar",1,199.00,0,credit_card,organic,completed
+24,2025-01-05,122,602,"Zapatillas AirFlow","Deportes",1,110.00,0,credit_card,organic,completed
+25,2025-01-06,123,902,"Teclado Mecánico","Electrónica",1,75.00,0,debit_card,email,completed
+26,2025-01-06,124,503,"Auriculares Pro Max","Electrónica",1,89.99,0,credit_card,organic,completed
+27,2025-01-06,125,903,"Mouse Wireless","Electrónica",1,19.99,0,credit_card,organic,completed
+28,2025-01-06,126,803,"Remera Training","Moda",1,22.00,0,debit_card,ads,completed
+29,2025-01-06,127,804,"Buzo Hoodie","Moda",1,45.00,0,credit_card,organic,completed
+30,2025-01-07,128,603,"Zapatillas Street","Deportes",1,95.00,0,credit_card,email,completed
+31,2025-01-07,129,701,"Silla Gamer Ultra","Hogar",1,199.00,0,credit_card,organic,completed
+32,2025-01-07,130,805,"Campera Windproof","Moda",1,79.00,10,debit_card,ads,completed
+33,2025-01-07,131,902,"Teclado Mecánico","Electrónica",1,75.00,0,credit_card,organic,completed
+34,2025-01-07,132,903,"Mouse Wireless","Electrónica",1,19.99,0,credit_card,organic,completed
+35,2025-01-08,133,501,"Auriculares Pro","Electrónica",1,59.99,5,credit_card,email,completed
+36,2025-01-08,134,601,"Zapatillas RunX","Deportes",1,89.90,0,debit_card,ads,completed
+37,2025-01-08,135,702,"Escritorio Compact","Hogar",1,129.00,0,credit_card,organic,completed
+38,2025-01-08,136,802,"Pantalón Cargo","Moda",1,35.00,0,credit_card,organic,completed
+39,2025-01-08,137,503,"Auriculares Pro Max","Electrónica",1,89.99,10,credit_card,email,completed
+40,2025-01-09,138,804,"Buzo Hoodie","Moda",1,45.00,0,credit_card,ads,completed
+41,2025-01-09,139,603,"Zapatillas Street","Deportes",1,95.00,0,credit_card,organic,completed
+42,2025-01-09,140,702,"Escritorio Compact","Hogar",1,129.00,0,debit_card,organic,completed
+43,2025-01-09,141,503,"Auriculares Pro Max","Electrónica",1,89.99,5,credit_card,organic,completed
+44,2025-01-09,142,903,"Mouse Wireless","Electrónica",1,19.99,0,credit_card,email,completed
+45,2025-01-10,143,901,"Mouse RGB","Electrónica",1,25.00,0,debit_card,ads,completed
+46,2025-01-10,144,902,"Teclado Mecánico","Electrónica",1,75.00,0,credit_card,organic,completed
+47,2025-01-10,145,702,"Escritorio Compact","Hogar",1,129.00,0,credit_card,email,completed
+48,2025-01-10,146,804,"Buzo Hoodie","Moda",1,45.00,0,debit_card,organic,completed
+49,2025-01-10,147,503,"Auriculares Pro Max","Electrónica",1,89.99,0,credit_card,organic,completed
+50,2025-01-11,148,802,"Pantalón Cargo","Moda",1,35.00,0,credit_card,ads,completed
+51,2025-01-11,149,603,"Zapatillas Street","Deportes",1,95.00,0,credit_card,email,completed
+52,2025-01-11,150,705,"Mesa Escritorio XL","Hogar",1,299.00,0,credit_card,organic,completed
+53,2025-01-11,151,801,"Remera Oversize","Moda",2,15.50,0,debit_card,organic,completed
+54,2025-01-11,152,903,"Mouse Wireless","Electrónica",1,19.99,0,credit_card,ads,completed
+55,2025-01-12,153,501,"Auriculares Pro","Electrónica",1,59.99,0,credit_card,organic,completed
+56,2025-01-12,154,902,"Teclado Mecánico","Electrónica",1,75.00,0,debit_card,organic,completed
+57,2025-01-12,155,705,"Mesa Escritorio XL","Hogar",1,299.00,20,credit_card,ads,completed
+58,2025-01-12,156,804,"Buzo Hoodie","Moda",1,45.00,0,credit_card,email,completed
+59,2025-01-12,157,503,"Auriculares Pro Max","Electrónica",1,89.99,0,credit_card,organic,completed
+60,2025-01-13,158,603,"Zapatillas Street","Deportes",1,95.00,5,credit_card,organic,completed
+61,2025-01-13,159,903,"Mouse Wireless","Electrónica",1,19.99,0,credit_card,organic,completed
+62,2025-01-13,160,702,"Escritorio Compact","Hogar",1,129.00,0,debit_card,ads,completed
+63,2025-01-13,161,805,"Campera Windproof","Moda",1,79.00,0,credit_card,email,completed
+64,2025-01-13,162,503,"Auriculares Pro Max","Electrónica",1,89.99,0,credit_card,organic,completed
+65,2025-01-14,163,801,"Remera Oversize","Moda",1,15.50,0,credit_card,organic,completed
+66,2025-01-14,164,603,"Zapatillas Street","Deportes",1,95.00,10,debit_card,ads,completed
+67,2025-01-14,165,702,"Escritorio Compact","Hogar",1,129.00,0,credit_card,organic,completed
+68,2025-01-14,166,504,"Auriculares Pro Elite","Electrónica",1,120.00,0,credit_card,email,completed
+69,2025-01-14,167,903,"Mouse Wireless","Electrónica",1,19.99,0,credit_card,organic,completed
+70,2025-01-15,168,804,"Buzo Hoodie","Moda",1,45.00,0,debit_card,organic,completed
+71,2025-01-15,169,702,"Escritorio Compact","Hogar",1,129.00,0,credit_card,ads,completed
+72,2025-01-15,170,601,"Zapatillas RunX","Deportes",1,89.90,0,credit_card,organic,completed
+73,2025-01-15,171,903,"Mouse Wireless","Electrónica",1,19.99,0,debit_card,email,completed
+74,2025-01-15,172,503,"Auriculares Pro Max","Electrónica",1,89.99,0,credit_card,organic,completed
+75,2025-01-16,173,705,"Mesa Escritorio XL","Hogar",1,299.00,0,credit_card,organic,completed
+76,2025-01-16,174,801,"Remera Oversize","Moda",1,15.50,0,credit_card,ads,completed
+77,2025-01-16,175,504,"Auriculares Pro Elite","Electrónica",1,120.00,5,credit_card,organic,completed
+78,2025-01-16,176,903,"Mouse Wireless","Electrónica",1,19.99,0,debit_card,email,completed
+79,2025-01-16,177,603,"Zapatillas Street","Deportes",1,95.00,0,credit_card,organic,completed
+80,2025-01-17,178,805,"Campera Windproof","Moda",1,79.00,0,credit_card,organic,completed
+81,2025-01-17,179,702,"Escritorio Compact","Hogar",1,129.00,10,debit_card,ads,completed
+82,2025-01-17,180,503,"Auriculares Pro Max","Electrónica",1,89.99,0,credit_card,organic,completed
+83,2025-01-17,181,902,"Teclado Mecánico","Electrónica",1,75.00,0,credit_card,organic,completed
+84,2025-01-17,182,903,"Mouse Wireless","Electrónica",1,19.99,0,credit_card,email,completed
+85,2025-01-18,183,601,"Zapatillas RunX","Deportes",1,89.90,0,credit_card,organic,completed
+86,2025-01-18,184,904,"Mouse Classic","Electrónica",1,14.99,0,debit_card,ads,completed
+87,2025-01-18,185,705,"Mesa Escritorio XL","Hogar",1,299.00,15,credit_card,organic,completed
+88,2025-01-18,186,804,"Buzo Hoodie","Moda",1,45.00,0,credit_card,email,completed
+89,2025-01-18,187,503,"Auriculares Pro Max","Electrónica",1,89.99,0,credit_card,organic,completed
+90,2025-01-19,188,903,"Mouse Wireless","Electrónica",1,19.99,0,credit_card,organic,completed
+91,2025-01-19,189,701,"Silla Gamer Ultra","Hogar",1,199.00,0,credit_card,organic,completed
+92,2025-01-19,190,803,"Remera Training","Moda",1,22.00,0,debit_card,ads,completed
+93,2025-01-19,191,503,"Auriculares Pro Max","Electrónica",1,89.99,0,credit_card,email,completed
+94,2025-01-19,192,602,"Zapatillas AirFlow","Deportes",1,110.00,0,credit_card,organic,completed
+95,2025-01-20,193,504,"Auriculares Pro Elite","Electrónica",1,120.00,0,credit_card,email,completed
+96,2025-01-20,194,902,"Teclado Mecánico","Electrónica",1,75.00,0,credit_card,organic,completed
+97,2025-01-20,195,603,"Zapatillas Street","Deportes",1,95.00,0,debit_card,ads,completed
+98,2025-01-20,196,701,"Silla Gamer Ultra","Hogar",1,199.00,0,credit_card,organic,completed
+99,2025-01-20,197,903,"Mouse Wireless","Electrónica",1,19.99,0,credit_card,organic,completed
+100,2025-01-21,198,805,"Campera Windproof","Moda",1,79.00,10,debit_card,email,completed
+101,2025-01-21,199,701,"Silla Gamer Ultra","Hogar",1,199.00,0,credit_card,organic,completed
+102,2025-01-21,200,504,"Auriculares Pro Elite","Electrónica",1,120.00,5,credit_card,organic,completed
+103,2025-01-21,201,903,"Mouse Wireless","Electrónica",1,19.99,0,credit_card,email,completed
+104,2025-01-21,202,602,"Zapatillas AirFlow","Deportes",1,110.00,0,credit_card,ads,completed
+105,2025-01-22,203,804,"Buzo Hoodie","Moda",1,45.00,0,credit_card,organic,completed
+106,2025-01-22,204,902,"Teclado Mecánico","Electrónica",1,75.00,0,debit_card,ads,completed
+107,2025-01-22,205,503,"Auriculares Pro Max","Electrónica",1,89.99,0,credit_card,organic,completed
+108,2025-01-22,206,705,"Mesa Escritorio XL","Hogar",1,299.00,0,credit_card,email,completed
+109,2025-01-22,207,603,"Zapatillas Street","Deportes",1,95.00,0,credit_card,organic,completed
+110,2025-01-23,208,504,"Auriculares Pro Elite","Electrónica",1,120.00,10,credit_card,organic,completed
